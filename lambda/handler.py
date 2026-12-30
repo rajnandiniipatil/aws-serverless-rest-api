@@ -1,5 +1,4 @@
 import json
-from urllib.parse import parse_qs
 
 
 def lambda_handler(event, context):
